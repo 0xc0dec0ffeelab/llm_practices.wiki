@@ -4,6 +4,7 @@
 ## LLM
 - [llama_index](https://github.com/run-llama/llama_index)
 - [Open-source Generative AI](https://saharh.notion.site/1e4a35681007464faaa7cc5fe00dbd34?v=0e2f8309375c4f8d885f6221354576f3)
+- [llm-course](https://github.com/mlabonne/llm-course)
 
 ## RAG
 - [Building RAG-based LLM Applications for Production](https://www.anyscale.com/blog/a-comprehensive-guide-for-building-rag-based-llm-applications-part-1)
