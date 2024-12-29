@@ -8,6 +8,7 @@
 - [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory)
 - [ollama](https://github.com/ollama/ollama)
 - [Open WebUI for LLM](https://github.com/open-webui/open-webui)
+- [self-llm](https://github.com/datawhalechina/self-llm)
 
 ## RAG
 - [Building RAG-based LLM Applications for Production](https://www.anyscale.com/blog/a-comprehensive-guide-for-building-rag-based-llm-applications-part-1)
